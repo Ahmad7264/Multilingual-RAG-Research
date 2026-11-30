@@ -5,15 +5,6 @@
 \*\*A Pilot Study with Hindi, Bengali, and Telugu\*\*
 
 
-
-\[!\[Repository](https://img.shields.io/badge/GitHub-Research%20Code-black?logo=github)](https://github.com/Ahmad7264/Multilingual-RAG-Research)
-
-\[!\[Language](https://img.shields.io/badge/Language-Python-blue)]()
-
-\[!\[Status](https://img.shields.io/badge/Status-Research%20Project-orange)]()
-
-
-
 \## Overview
 
 
