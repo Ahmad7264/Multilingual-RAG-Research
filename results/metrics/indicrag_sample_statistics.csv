@@ -1,0 +1,6 @@
+language,sample_records,missing_questions,missing_answers,missing_paragraphs,fields
+en,1000,0,0,0,"question,answer,paragraph,title,wiki_id,url,language,source_lang"
+hi,1000,0,0,0,"question,answer,paragraph,title,wiki_id,url,language,source_lang"
+mai,1000,0,0,0,"question,answer,paragraph,title,wiki_id,url,language,source_lang"
+bn,1000,0,0,0,"question,answer,paragraph,title,wiki_id,url,language,source_lang"
+te,1000,0,0,0,"question,answer,paragraph,title,wiki_id,url,language,source_lang"

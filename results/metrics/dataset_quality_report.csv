@@ -1,0 +1,22 @@
+language,total_rows,total_columns,columns,missing_questions,missing_answers,empty_questions,empty_answers,duplicate_questions,question_column_found,answer_column_found
+Assamese,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Bengali,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Dogri,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+English,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Gujarati,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Hindi,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Kannada,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Konkani,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Maithili,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Malayalam,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Manipuri,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Marathi,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Nepali,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Odia,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Punjabi,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Sanskrit,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Sindhi,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Tamil,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Telugu,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+Urdu,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
+meitei,3471,3,"Question, Answer, Domain",0,0,0,0,1,True,True
