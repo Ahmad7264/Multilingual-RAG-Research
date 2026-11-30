@@ -131,13 +131,6 @@ Raw dataset files are not included in this repository. Users should obtain the d
 
 Multilingual-RAG-Research/
 
-│
-
-├── configs/
-
-├── data/
-
-├── notebooks/
 
 ├── results/
 
