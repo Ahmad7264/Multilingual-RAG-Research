@@ -1,0 +1,33 @@
+{
+  "run_description": "Tokenizer-consistent Method D reproducibility rerun",
+  "python": "3.14.6",
+  "torch": "2.15.0+cpu",
+  "cuda_available": false,
+  "device_requested": "cpu",
+  "model": "intfloat/multilingual-e5-small",
+  "batch_size": 16,
+  "seed": 42,
+  "languages": ["hi", "bn", "te"],
+  "split_counts_per_language": {
+    "train": 699,
+    "validation": 150,
+    "test": 150
+  },
+  "selected_gamma": 0.1,
+  "validation_mrr_at_10": 0.8280485008818343,
+  "package_versions": {
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.24.0",
+    "rank-bm25": "0.2.2",
+    "indic-transliteration": "2.3.83",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "pyarrow": "26.0.1"
+  },
+  "input_sha256": {
+    "hi.parquet": "dec06db0980ff8e2311670442a830ca572eeb0c1790210797a7b655715e27c3c",
+    "bn.parquet": "4f2d11d1a6ee58f847678034595c5bdd5c842238428d83883329786e2ed3ddab",
+    "te.parquet": "81aa788a398a073db7189338b4128044469d12ab6958ca51e14a53c5d44742b6"
+  },
+  "note": "The upstream dataset revision was not retained. These hashes identify the local processed Parquet inputs, not the upstream source revision."
+}
