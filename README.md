@@ -115,7 +115,7 @@ The first Method D significance script evaluates 18 comparisons: Method D versus
 
 After adaptive-hybrid query-level results are available, run:
 
-python src/analyze_combined_method_d_27.py --method-d results/metrics/method_d_test_query_level.csv --adaptive results/metrics/statistical_query_level_results.csv --original-18 results/metrics/method_d_significance_report.csv --output results/metrics/combined_method_d_27_comparisons.csv
+python src/analyze_combined_method_d_27.py --method-d results/metrics/corrected_2026-12-14_method_d_test_query_level.csv --adaptive results/metrics/corrected_2026-12-14_adaptive_comparison_query_level.csv --original-18 results/metrics/corrected_2026-12-14_method_d_significance_18_tests.csv --output results/metrics/recomputed_method_d_27_comparisons.csv
 
 This script adds nine exploratory Method D versus adaptive-hybrid comparisons. It preserves the original 18 test estimates and recalculates Holm-adjusted p-values across all 27 comparisons. The adaptive-hybrid comparisons were added after the initial 18-test analysis and must be described as exploratory.
 
@@ -133,6 +133,22 @@ The reported sensitivity analysis produced four raw p-values below 0.05; none re
 Method D has the largest aggregate point estimates in this comparison. The observed differences are small and language-pair dependent. No comparison remains statistically significant after the combined Holm correction across 27 tests.
 
 The results/metrics directory may contain historical outputs from earlier experiment versions. Use the corrected run's specifically named outputs and manifest when reproducing the corrected Method D analysis; do not silently mix older and corrected result files.
+
+### Corrected run files archived on 14 December 2026
+
+The following dated files preserve the tokenizer-consistent rerun and the associated exploratory analysis without replacing the earlier result files:
+
+- results/metrics/corrected_2026-12-14_method_d_test_query_level.csv — 4,050 query/method observations.
+- results/metrics/corrected_2026-12-14_adaptive_comparison_query_level.csv — 4,050 query/method observations used for the adaptive-hybrid comparison.
+- results/metrics/corrected_2026-12-14_method_d_test_language_pair_summary.csv — language-pair summaries.
+- results/metrics/corrected_2026-12-14_method_d_test_overall_summary_three_methods.csv — dense-only, fixed-hybrid, and Method D aggregate summary.
+- results/metrics/corrected_2026-12-14_overall_summary.csv — four-method aggregate summary including adaptive hybrid.
+- results/metrics/corrected_2026-12-14_method_d_gamma_validation.csv — validation gamma grid and MRR@10.
+- results/metrics/corrected_2026-12-14_method_d_significance_18_tests.csv — the original 18 Method D paired comparisons.
+- results/metrics/corrected_2026-12-14_combined_27_comparisons.csv — combined 18 + 9 exploratory comparison family with Holm adjustment.
+- results/metrics/method_d_run_environment.json — CPU/device, package versions, split counts, and input hashes.
+
+The processed Parquet inputs themselves are intentionally not published here. The CSV files contain derived experiment outputs, not the raw source passages.
 
 ## Limitations
 
