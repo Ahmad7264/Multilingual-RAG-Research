@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="790" viewBox="0 0 1500 790" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="830" viewBox="0 0 1500 830" role="img" aria-labelledby="title desc">
 <title id="title">Method D versus dense-only retrieval across language pairs</title>
 <desc id="desc">Two heatmaps show exact differences in MRR at 10 and positive-only nDCG at 10 for the nine ordered Hindi, Bengali, and Telugu query and document language pairs. Values are Method D minus dense-only.</desc>
 <defs>
@@ -18,7 +18,7 @@
 <rect width="1500" height="790" fill="#ffffff"/>
 <text x="750" y="62" text-anchor="middle" class="title">Method D versus dense-only retrieval across language pairs</text>
 <text x="415" y="155" text-anchor="middle" class="panel-title">MRR@10 difference</text>
-<text x="415" y="190" text-anchor="middle" class="axis-title">Document language</text>
+<text x="415" y="720" text-anchor="middle" class="axis-title">Document language</text>
 <text x="115" y="425" transform="rotate(-90 115 425)" text-anchor="middle" class="axis-title">Query language</text>
 <text x="170" y="282" text-anchor="end" class="tick">Bengali (bn)</text>
 <rect x="190" y="200" width="150" height="150" rx="2" fill="#57b65f" stroke="#ffffff" stroke-width="5"/>
@@ -48,7 +48,7 @@
 <text x="415" y="680" text-anchor="middle" class="tick">Hindi (hi)</text>
 <text x="565" y="680" text-anchor="middle" class="tick">Telugu (te)</text>
 <text x="1075" y="155" text-anchor="middle" class="panel-title">Positive-only nDCG@10 difference</text>
-<text x="1075" y="190" text-anchor="middle" class="axis-title">Document language</text>
+<text x="1075" y="720" text-anchor="middle" class="axis-title">Document language</text>
 <text x="775" y="425" transform="rotate(-90 775 425)" text-anchor="middle" class="axis-title">Query language</text>
 <text x="830" y="282" text-anchor="end" class="tick">Bengali (bn)</text>
 <rect x="850" y="200" width="150" height="150" rx="2" fill="#66bd63" stroke="#ffffff" stroke-width="5"/>
@@ -83,6 +83,6 @@
  <text x="1410" y="443">0.000</text>
  <text x="1410" y="650">−0.016</text>
 </g>
-<text x="750" y="745" text-anchor="middle" class="foot">Positive values favour Method D; negative values favour dense-only retrieval.</text>
-<text x="750" y="772" text-anchor="middle" class="foot">Differences are descriptive point estimates, not pair-level significance tests. nDCG is positive-only.</text>
+<text x="750" y="770" text-anchor="middle" class="foot">Positive values favour Method D; negative values favour dense-only retrieval.</text>
+<text x="750" y="800" text-anchor="middle" class="foot">Differences are descriptive point estimates, not pair-level significance tests. nDCG is positive-only.</text>
 </svg>
