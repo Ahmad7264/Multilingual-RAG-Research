@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="650" viewBox="0 0 1320 650" role="img" aria-labelledby="title desc">
+<title id="title">Method D language-pair differences</title><desc id="desc">Heatmaps show Method D minus dense-only MRR and positive-only nDCG differences for nine language pairs.</desc>
+<defs><linearGradient id="cb" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#f1a45d"/><stop offset="50%" stop-color="#fff8c9"/><stop offset="100%" stop-color="#238b57"/></linearGradient></defs>
+<rect width="1320" height="650" fill="#fff"/><text x="660" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#173b57">Pair-level change associated with Method D</text>
+<g font-family="Arial,sans-serif" fill="#173b57" font-weight="700" font-size="20" text-anchor="middle"><text x="350" y="83">MRR@10 difference</text><text x="930" y="83">Positive-only nDCG@10 difference</text></g>
+<g font-family="Arial,sans-serif" font-size="16" fill="#243746" text-anchor="middle"><text x="350" y="600">Document language</text><text x="930" y="600">Document language</text></g>
+<g font-family="Arial,sans-serif" font-size="16" fill="#243746" text-anchor="middle"><text x="130" y="226" transform="rotate(-90 130 226)">Query language</text><text x="710" y="226" transform="rotate(-90 710 226)">Query language</text></g>
+<g font-family="Arial,sans-serif" font-size="16" fill="#243746" text-anchor="end"><text x="165" y="185">bn</text><text x="165" y="305">hi</text><text x="165" y="425">te</text><text x="745" y="185">bn</text><text x="745" y="305">hi</text><text x="745" y="425">te</text></g>
+<g font-family="Arial,sans-serif" font-size="16" fill="#243746" text-anchor="middle"><text x="230" y="520">bn</text><text x="350" y="520">hi</text><text x="470" y="520">te</text><text x="810" y="520">bn</text><text x="930" y="520">hi</text><text x="1050" y="520">te</text></g>
+<!-- MRR cells -->
+<g stroke="#fff" stroke-width="3" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#152b3a">
+<rect x="170" y="120" width="120" height="120" fill="#55b46a"/><text x="230" y="186">+0.0102</text>
+<rect x="290" y="120" width="120" height="120" fill="#b8df79"/><text x="350" y="186">+0.0053</text>
+<rect x="410" y="120" width="120" height="120" fill="#f0f6b6"/><text x="470" y="186">+0.0010</text>
+<rect x="170" y="240" width="120" height="120" fill="#f7f6bd"/><text x="230" y="306">+0.0001</text>
+<rect x="290" y="240" width="120" height="120" fill="#c5e77e"/><text x="350" y="306">+0.0049</text>
+<rect x="410" y="240" width="120" height="120" fill="#f8c879"/><text x="470" y="306">-0.0045</text>
+<rect x="170" y="360" width="120" height="120" fill="#4eb164"/><text x="230" y="426">+0.0110</text>
+<rect x="290" y="360" width="120" height="120" fill="#eef4b5"/><text x="350" y="426">+0.0016</text>
+<rect x="410" y="360" width="120" height="120" fill="#168a4b"/><text x="470" y="426">+0.0152</text>
+<!-- nDCG cells -->
+<rect x="750" y="120" width="120" height="120" fill="#60b96b"/><text x="810" y="186">+0.0095</text>
+<rect x="870" y="120" width="120" height="120" fill="#b2dd76"/><text x="930" y="186">+0.0060</text>
+<rect x="990" y="120" width="120" height="120" fill="#faf1b5"/><text x="1050" y="186">-0.0009</text>
+<rect x="750" y="240" width="120" height="120" fill="#eef4b6"/><text x="810" y="306">+0.0014</text>
+<rect x="870" y="240" width="120" height="120" fill="#d2eb8a"/><text x="930" y="306">+0.0036</text>
+<rect x="990" y="240" width="120" height="120" fill="#f6c277"/><text x="1050" y="306">-0.0049</text>
+<rect x="750" y="360" width="120" height="120" fill="#4fb365"/><text x="810" y="426">+0.0113</text>
+<rect x="870" y="360" width="120" height="120" fill="#dff0a1"/><text x="930" y="426">+0.0028</text>
+<rect x="990" y="360" width="120" height="120" fill="#4cae64"/><text x="1050" y="426">+0.0114</text></g>
+<rect x="1160" y="150" width="22" height="300" fill="url(#cb)" stroke="#243746" stroke-width="1"/>
+<g font-family="Arial,sans-serif" font-size="13" fill="#243746"><text x="1190" y="155">+0.015</text><text x="1190" y="302">0.000</text><text x="1190" y="450">−0.015</text></g>
+<text x="660" y="635" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#627c8e">Values are Method D − dense-only; positive values favour Method D. nDCG values are positive-only.</text>
+</svg>
