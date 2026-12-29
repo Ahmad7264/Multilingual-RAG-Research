@@ -2,8 +2,8 @@
 
 **Pilot study with Hindi, Bengali, and Telugu**
 
-[![Latest release](https://img.shields.io/github/v/release/Ahmad7264/Multilingual-RAG-Research?label=GitHub%20release)](https://github.com/Ahmad7264/Multilingual-RAG-Research/releases/tag/v1.0.1)
-[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25204466.svg)](https://doi.org/10.5281/zenodo.25204466)
+[![Latest release](https://img.shields.io/github/v/release/Ahmad7264/Multilingual-RAG-Research?label=GitHub%20release)](https://github.com/Ahmad7264/Multilingual-RAG-Research/releases/tag/v1.0.2)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25755630.svg)](https://doi.org/10.5281/zenodo.25755630)
 
 This repository contains source code, experiment scripts, and selected evaluation outputs for a pilot study of transliteration-augmented hybrid retrieval across Hindi, Bengali, and Telugu.
 
@@ -74,11 +74,11 @@ The corrected rerun makes the original-script BM25 comparator consistent with th
 
 ## Corrected release and reproducibility status
 
-The corrected tokenizer-consistent rerun and its associated result files are included in the **[v1.0.1 GitHub release](https://github.com/Ahmad7264/Multilingual-RAG-Research/releases/tag/v1.0.1)** and archived on Zenodo:
+The corrected tokenizer-consistent rerun, query-level evaluation outputs, updated aggregate summary, and corrected Figure 2 are included in the **[v1.0.2 GitHub release](https://github.com/Ahmad7264/Multilingual-RAG-Research/releases/tag/v1.0.2)** and archived on Zenodo:
 
-- **Version:** `v1.0.1`
-- **Zenodo version DOI:** [10.5281/zenodo.25204466](https://doi.org/10.5281/zenodo.25204466)
-- **GitHub release:** [v1.0.1 – Corrected Results and Reproducibility Update](https://github.com/Ahmad7264/Multilingual-RAG-Research/releases/tag/v1.0.1)
+- **Version:** `v1.0.2`
+- **Zenodo version DOI:** [10.5281/zenodo.25755630](https://doi.org/10.5281/zenodo.25755630)
+- **GitHub release:** [v1.0.2 – Corrected Results and Reproducibility Update](https://github.com/Ahmad7264/Multilingual-RAG-Research/releases/tag/v1.0.2)
 
 ### Corrected Method D environment
 
@@ -106,7 +106,8 @@ The corrected run selected the following fusion weights on validation MRR@10: fi
 - `src/` — data audits, retrieval baselines, hybrid methods, and statistical analysis.
 - `results/metrics/` — selected aggregate, language-pair, query-level, validation, and statistical outputs.
 - `images/` — original vector figures used in this README.
-- `experiment_environment.txt` — environment snapshot.
+- `experiment_environment.txt` — sanitized software and execution environment summary.
+- `results/metrics/historical/` — superseded, undated outputs retained for research history; do not use them as the canonical results for the current manuscript.
 - `requirements.txt` — Python dependencies.
 
 ## Installation
@@ -182,7 +183,7 @@ The following dated files preserve the tokenizer-consistent rerun and associated
 - `results/metrics/corrected_2026-12-14_combined_27_comparisons.csv` — combined 18 + 9 exploratory comparisons with Holm adjustment.
 - `results/metrics/method_d_run_environment.json` — CPU/device settings, package versions, split counts, and input hashes.
 
-The `results/metrics/` directory may contain historical outputs from earlier experiment versions. Use the corrected, dated outputs and the run manifest when reproducing or citing the corrected Method D analysis; do not silently mix older and corrected result files.
+Superseded, undated outputs are retained under `results/metrics/historical/` for provenance only. Use the corrected, dated outputs and the run manifest when reproducing or citing the current Method D analysis; do not mix historical files with the corrected results.
 
 ## Interpretation and limitations
 
@@ -198,7 +199,7 @@ The `results/metrics/` directory may contain historical outputs from earlier exp
 
 **Software release (Zenodo):**
 
-Md Dilshad. (2026). *Multilingual-RAG-Research: Corrected Results and Reproducibility Update* (Version v1.0.1) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25204466](https://doi.org/10.5281/zenodo.25204466)
+Md Dilshad. (2026). *Multilingual-RAG-Research: Corrected Results and Reproducibility Update* (Version v1.0.2) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25755630](https://doi.org/10.5281/zenodo.25755630)
 
 The associated research manuscript is currently in preparation. Once publication details are available, this section will be updated with the paper citation.
 
