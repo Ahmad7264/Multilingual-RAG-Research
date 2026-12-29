@@ -2,7 +2,7 @@
 
 **Pilot study with Hindi, Bengali, and Telugu**
 
-[![Latest release](https://img.shields.io/github/v/release/Ahmad7264/Multilingual-RAG-Research?label=GitHub%20release)](https://github.com/Ahmad7264/Multilingual-RAG-Research/releases/tag/v1.0.2)
+[![Latest release](https://img.shields.io/github/v/release/Ahmad7264/Multilingual-RAG-Research?label=GitHub%20release)](https://github.com/Ahmad7264/Multilingual-RAG-Research/releases/tag/v1.0.3)
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25755630.svg)](https://doi.org/10.5281/zenodo.25755630)
 
 This repository contains source code, experiment scripts, and selected evaluation outputs for a pilot study of transliteration-augmented hybrid retrieval across Hindi, Bengali, and Telugu.
